@@ -52,7 +52,7 @@ step-by-step recipe that uses this skill's commands and writes the annotated pro
 ## Inputs and outputs
 
 - **Read:** SnapGene `.dna`, GenBank (`.gb`, `.gbk`, `.genbank`) and
-  single-record FASTA, plus gene locus bundles (`GENE.locus.json` from `degron-db locus`).
+  single-record FASTA, plus gene locus bundles (`GENE.locus.json` from `isoform-db locus`).
   The **content** decides the format: GenBank saved as `.dna`
   reads as GenBank with a `content_format_mismatch` warning; Word/PDF/image files fail
   with a clear message. FASTA is sequence-only and linear.

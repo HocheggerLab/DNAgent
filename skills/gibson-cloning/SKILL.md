@@ -216,7 +216,7 @@ the report), and the vector's cut site if it is still visible in the product. Co
 come from the JSON report, never from arithmetic you did yourself.
 
 **If the insert sequence came from an isoform decision** (a cDNA cloned from scratch, with
-the isoform chosen from degron-db or another database), `open_file` the evidence *first* —
+the isoform chosen from isoform-db or another database), `open_file` the evidence *first* —
 the `GENE.locus.json` locus bundle, which opens an Isoforms tab — and `present` the product
 after it. The user then has the justification and the construct side by side, and the
 product is the active tab. Tell them to click **Isoforms** on the locus tab; it lands on Map.
