@@ -95,7 +95,7 @@ Canonical app references: `README.md`, `docs/fragment-annotations.md`,
 
 ## Gene loci and isoforms
 
-A `GENE.locus.json` bundle (exported by `degron-db locus <SYMBOL>`) opens as a linear
+A `GENE.locus.json` bundle (exported by `isoform-db locus <SYMBOL>`) opens as a linear
 record: one `mRNA` (or `misc_RNA`) feature per transcript joining its exons, and a `CDS`
 feature labelled `<transcript> CDS` that includes the stop codon. `features`, `sequence`
 and `translate --feature` work as usual.
